@@ -1,20 +1,20 @@
 {
-  "name": "workspace_mcp",
-  "package": "workspace-mcp",
-  "version": "1.0.0",
-  "title": "مكتبة workspace_mcp — مكتبة auth للغة APL للغة APL",
-  "description": "مكتبة auth للغة APL. كلمات عربية للغة APL تلف حزمة auth.",
-  "entry": "workspace_mcp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "workspace-mcp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "workspace_mcp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-workspace_mcp"
+ "name": "workspace_mcp",
+ "package": "workspace-mcp",
+ "version": "1.0.0",
+ "title": "مكتبة workspace_mcp للغة APL",
+ "description": "مكتبة auth للغة APL. كلمات عربية للغة APL تلف حزمة auth.",
+ "entry": "workspace_mcp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "workspace-mcp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "workspace_mcp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-workspace_mcp"
 }
